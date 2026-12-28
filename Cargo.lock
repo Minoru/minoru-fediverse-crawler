@@ -528,9 +528,9 @@ checksum = "62d75c6c4b2ce8385bdbe2bd2355b3df6a50f75d42b18d460d05c6e094c025b3"
 
 [[package]]
 name = "httpmock"
-version = "0.9.0"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "654f72e90ee9871781fd37154c1c0049ef20f988f8a2931887dc285170e682ab"
+checksum = "ca6d94a6dac9c89720473b89783786f1bd04cc1b13cc2fab73e32f9a6aa33e3d"
 dependencies = [
  "assert-json-diff",
  "base64 0.23.1",
@@ -543,6 +543,7 @@ dependencies = [
  "hyper",
  "hyper-util",
  "path-tree",
+ "pollster",
  "regex",
  "serde",
  "serde_json",
@@ -921,6 +922,12 @@ name = "pkg-config"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548"
+
+[[package]]
+name = "pollster"
+version = "1.0.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7e9b9cf600136f5b976fbc5727d58c26e1ecab8ee23088d44ef1c7af793550ab"
 
 [[package]]
 name = "potential_utf"
